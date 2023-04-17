@@ -14,3 +14,12 @@
 
 [Video](https://drive.google.com/file/d/1T-R2csYNvwHQY9nIJ7gNiW9vY5k8te9i/view?usp=sharing)
 
+## Tener en cuenta al probar la API en Postman
+
+Existe un environment creado el cual tiene la dirección IP del servidor donde se encuentra desplegado la aplicación.
+
+La Dirección IP es: http://54.234.15.150
+
+![image](https://user-images.githubusercontent.com/32427075/232377702-3db40993-c1c6-42fa-9998-1c26256faeb7.png)
+
+
