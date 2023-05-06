@@ -20,5 +20,7 @@ Existe un environment creado el cual tiene la dirección IP del servidor donde s
 
 La Dirección IP es: http://34.111.221.117
 
-![postman servicio gcp](https://user-images.githubusercontent.com/111307672/233802771-8cb8213c-cb9c-4aa5-88a3-7dc658eb6693.png)
+![image](https://user-images.githubusercontent.com/111307672/236592544-63a93e61-db27-4f3e-83bb-4d0599742fd5.png)
+
+
 
