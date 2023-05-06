@@ -12,7 +12,7 @@
 
 ## Video Presentación de la Entrega
 
-[Video](https://uniandes-my.sharepoint.com/:b:/r/personal/lt_beltranr1_uniandes_edu_co/Documents/Nube/Semana%204/Arquitectura,%20conclusiones%20y%20consideraciones.pdf?csf=1&web=1&e=joVZ9a)
+[Video](https://uniandes-my.sharepoint.com/:v:/r/personal/lt_beltranr1_uniandes_edu_co/Documents/Nube/Semana%204/[VideoEntrega3.webm](https://uniandes-my.sharepoint.com/:v:/r/personal/lt_beltranr1_uniandes_edu_co/Documents/Nube/Semana%204/VideoEntrega3.webm?csf=1&web=1&e=U1hI3e)?csf=1&web=1&e=U1hI3e)
 
 ## Tener en cuenta al probar la API en Postman
 
