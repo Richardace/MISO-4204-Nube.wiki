@@ -1,14 +1,14 @@
 ## Documentación de servicios
 
-[Postman](https://github.com/Richardace/MISO-4204-Nube/wiki/Postman)
+[Postman](https://github.com/Richardace/MISO-4204-Nube/wiki/Postman) ACTUALIZAR
 
 ## Documentación Analisis de Capacidad
 
-[Analisis de Capacidad](https://drive.google.com/file/d/1UOyLfRGLHvMImZgu3Y1DqEqmboavG6yd/view?usp=sharing)
+[Analisis de Capacidad](https://drive.google.com/file/d/1UOyLfRGLHvMImZgu3Y1DqEqmboavG6yd/view?usp=sharing)- ACTUALIZAR
 
 ## Documentación Arquitectura de la Aplicación
 
-[Arquitectura de la Aplicación](https://drive.google.com/file/d/1UyJiov-yLuUY40acP86eHcRMAWlIGfCv/view?usp=sharing)
+[Arquitectura de la Aplicación](https://drive.google.com/file/d/1UyJiov-yLuUY40acP86eHcRMAWlIGfCv/view?usp=sharing) - 
 
 ## Video Presentación de la Entrega
 
