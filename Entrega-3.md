@@ -8,11 +8,11 @@
 
 ## Documentación Arquitectura de la Aplicación
 
-[Arquitectura de la Aplicación](https://drive.google.com/file/d/1UyJiov-yLuUY40acP86eHcRMAWlIGfCv/view?usp=sharing) - 
+[Arquitectura de la Aplicación](https://uniandes-my.sharepoint.com/:b:/r/personal/lt_beltranr1_uniandes_edu_co/Documents/Nube/Semana%204/Arquitectura,%20conclusiones%20y%20consideraciones.pdf?csf=1&web=1&e=joVZ9a) 
 
 ## Video Presentación de la Entrega
 
-[Video](https://drive.google.com/file/d/1UALtuqIGHuar0ExWWgaCrcV_xSikDxvy/view?usp=sharing)
+[Video](https://uniandes-my.sharepoint.com/:b:/r/personal/lt_beltranr1_uniandes_edu_co/Documents/Nube/Semana%204/Arquitectura,%20conclusiones%20y%20consideraciones.pdf?csf=1&web=1&e=joVZ9a)
 
 ## Tener en cuenta al probar la API en Postman
 
