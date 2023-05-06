@@ -12,7 +12,7 @@
 
 ## Video Presentación de la Entrega
 
-[Video](https://uniandes-my.sharepoint.com/:v:/r/personal/lt_beltranr1_uniandes_edu_co/Documents/Nube/Semana%204/[VideoEntrega3.webm](https://uniandes-my.sharepoint.com/:v:/r/personal/lt_beltranr1_uniandes_edu_co/Documents/Nube/Semana%204/VideoEntrega3.webm?csf=1&web=1&e=U1hI3e)?csf=1&web=1&e=U1hI3e)
+[Video](https://uniandes-my.sharepoint.com/:v:/r/personal/lt_beltranr1_uniandes_edu_co/Documents/Nube/Semana%204/[VideoEntrega3.webm](https://uniandes-my.sharepoint.com/:v:/r/personal/lt_beltranr1_uniandes_edu_co/Documents/Nube/Semana%204/VideoEntrega3.webm?csf=1&web=1&e=aW22gd)?csf=1&web=1&e=aW22gd)
 
 ## Tener en cuenta al probar la API en Postman
 
