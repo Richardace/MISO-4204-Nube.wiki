@@ -8,7 +8,7 @@
 
 ## Documentación Arquitectura de la Aplicación
 
-[Arquitectura de la Aplicación](https://uniandes-my.sharepoint.com/:b:/r/personal/lt_beltranr1_uniandes_edu_co/Documents/Nube/Semana%204/Arquitectura,%20conclusiones%20y%20consideraciones.pdf?csf=1&web=1&e=joVZ9a) 
+[Arquitectura de la Aplicación](https://uniandes-my.sharepoint.com/:w:/r/personal/lt_beltranr1_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B7DC528C3-10CE-45AD-AEA2-AEB74699AD79%7D&file=Arquitectura%2C%20conclusiones%20y%20consideraciones.docx&action=default&mobileredirect=true) 
 
 ## Video Presentación de la Entrega
 
