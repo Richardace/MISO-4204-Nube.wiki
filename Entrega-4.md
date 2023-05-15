@@ -12,7 +12,7 @@
 
 ## Video Presentación de la Entrega
 
-[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/lt_beltranr1_uniandes_edu_co/EUnRFDdcUCVEsx_1wzi1i18BFAtwKvo-NETrETYPr4o_7g)
+[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/lt_beltranr1_uniandes_edu_co/ESvLxIR3nqhLsURsKPNZngsBgh8nz1ubN9DfQ3P2bRWfrw?e=EI3KYr)
 
 ## Tener en cuenta al probar la API en Postman
 
