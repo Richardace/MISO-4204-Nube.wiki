@@ -8,7 +8,7 @@
 
 ## Documentación Arquitectura de la Aplicación
 
-[Arquitectura de la Aplicación](https://drive.google.com/file/d/1YLbVB0LsESlbBCc3b3HmD68MEUVhwfuz/view?usp=sharing) 
+[Arquitectura de la Aplicación](https://uniandes-my.sharepoint.com/:b:/g/personal/lt_beltranr1_uniandes_edu_co/ESlMiERVntBKieWzdPo-v24BetmuHE8tBCU8YBvY9f0J2g?e=O1wJW4) 
 
 ## Video Presentación de la Entrega
 
