@@ -12,12 +12,12 @@
 
 ## Video Presentación de la Entrega
 
-[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/lt_beltranr1_uniandes_edu_co/ESvLxIR3nqhLsURsKPNZngsBgh8nz1ubN9DfQ3P2bRWfrw?e=EI3KYr)
+[Video]()
 
 ## Tener en cuenta al probar la API en Postman
 
 Existe un environment creado el cual tiene la dirección IP del servidor donde se encuentra desplegado la aplicación.
 
-La Dirección IP es: http://34.111.221.117
+La Dirección IP es: https://api-nube-ii65kvcfka-ue.a.run.app
 
-![image](https://user-images.githubusercontent.com/111307672/236592544-63a93e61-db27-4f3e-83bb-4d0599742fd5.png)
+![image](https://github.com/Richardace/MISO-4204-Nube/assets/111307672/f4c8bd31-c8e0-42a2-b942-cb0f57a1e96d)
